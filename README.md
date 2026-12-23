@@ -76,19 +76,18 @@ Ansible роль для установки и настройки Vector.
 - Права root (`become: true`)
 
 ## Переменные
-
- `vector_version` `0.45.0`  Версия Vector 
- `vector_config_dir` `/etc/vector` Каталог конфигурации
- `vector_service_state` | `started` | Состояние сервиса 
- `vector_service_enabled` | `true` | Автозапуск сервиса 
- `vector_config` это в `defaults/main.yml`  конфиг Vector 
+ - `vector_version` `0.45.0`  Версия Vector 
+ -  `vector_config_dir` `/etc/vector` Каталог конфигурации
+ -  `vector_service_state` | `started` | Состояние сервиса 
+ - `vector_service_enabled` | `true` | Автозапуск сервиса 
+ - `vector_config` это в `defaults/main.yml`  конфиг Vector 
 
 ## Пример использования
 
  yaml
 - hosts: vector
-  become: true
-  roles:
+-  become: true
+ - roles:
     - vector-role
 
  
