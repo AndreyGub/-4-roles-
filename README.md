@@ -95,7 +95,25 @@ Ansible роль для установки и настройки Vector.
 
  7. Нужно повторить шаги 3–6 для lighthouse-role
 
+<img width="1001" height="97" alt="image" src="https://github.com/user-attachments/assets/0ff5efb8-1be2-41b4-8237-54a7f29fae3a" />
+
+- lighthouse-role/tasks/main.yml — один LightHouse + веб-серверак
+ <img width="1111" height="562" alt="image" src="https://github.com/user-attachments/assets/fa6f8f1e-590e-4d81-b17b-3d1a4347a5c6" />
+
+- далее lighthouse-role/handlers/main.yml
+
+  <img width="1183" height="481" alt="image" src="https://github.com/user-attachments/assets/f5fe1729-136d-40f4-a074-9c5543f740f7" />
 
 
 
+- далее lighthouse-role/defaults/main.yml
 
+  <img width="1169" height="406" alt="image" src="https://github.com/user-attachments/assets/6639ec11-0647-4b76-a228-f8b6ca27b0f5" />
+
+- lighthouse-role/vars/main.yml
+
+  <img width="1195" height="527" alt="image" src="https://github.com/user-attachments/assets/2c376d95-9604-4220-be98-66b43832eae7" />
+
+- потом lighthouse-role/templates/lighthouse.conf.j2
+
+  
