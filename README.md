@@ -61,5 +61,6 @@ ansible-galaxy install -r requirements.yml -p roles
 
 <img width="1255" height="552" alt="image" src="https://github.com/user-attachments/assets/e19d21a2-afbe-4349-b35d-e1abba56e7fe" />
 
+получается так.. разделения: в defaults — то, что может менять юзер роли (vector_version, vector_config, пути), а в vars — внутренние системные значения (vector_service_name, vector_config_path, URL).
 
 
