@@ -29,23 +29,22 @@ ________________________________________
 
  
 ### Ответ:  
+0. Создайте два пустых публичных репозитория в любом своём проекте: vector-role и lighthouse-role.
+<img width="1208" height="445" alt="image" src="https://github.com/user-attachments/assets/ce085f88-606f-4c0d-a759-6604fbff07f7" />
+
+
+
 1. Создаем requirements.yml и скачаем роль ClickHouse
    <img width="1061" height="647" alt="image" src="https://github.com/user-attachments/assets/be014b9e-ff8b-4a93-898f-ac7e10853400" />
 2. Устанавливаем роль:
 ansible-galaxy install -r requirements.yml -p roles
    
-<img width="1305" height="329" alt="image" src="https://github.com/user-attachments/assets/ce90506c-fac3-4c27-a53c-4d598d51fd33" />
-
-3. Создайте два пустых публичных репозитория в любом своём проекте: vector-role и lighthouse-role.
-<img width="1208" height="445" alt="image" src="https://github.com/user-attachments/assets/ce085f88-606f-4c0d-a759-6604fbff07f7" />
-
--- 3.  Создаем requirements.yml и далее загрузка роли clickhouse.  Создаем рабочую директорию для playbook:
-
--- Создаем файл requirements.yml
--- Загружаем роль:
+<img width="1310" height="479" alt="image" src="https://github.com/user-attachments/assets/f1fd0630-751c-43e7-b12e-d3e50ee296e0" />
 
 
--- ansible-galaxy install -r requirements.yml -p roles
+3. Создаем и наполняем роль vector-role:
+   <img width="1001" height="85" alt="image" src="https://github.com/user-attachments/assets/6b1377fe-5726-40c8-b8d2-aef35bbcf49b" />
+
 
 
 
