@@ -45,7 +45,16 @@ ansible-galaxy install -r requirements.yml -p roles
 3. Создаем и наполняем роль vector-role:
    <img width="1001" height="85" alt="image" src="https://github.com/user-attachments/assets/6b1377fe-5726-40c8-b8d2-aef35bbcf49b" />
 
+4. Заполняем роль vector-role задачами из старого playbook и разнесиим переменные между vars и defaults
+ -- vector-role/tasks/main.yml — переносим сюда задачи установки и настройки Vector
+<img width="1233" height="602" alt="image" src="https://github.com/user-attachments/assets/f9022f32-ec1b-47e3-94c7-a8f916aed8ed" />
 
+-- далее сюда vector-role/handlers/main.yml
 
+<img width="1202" height="558" alt="image" src="https://github.com/user-attachments/assets/7d01b79e-51d9-4af7-873c-4c57493011e3" />
+
+-- далее vector-role/defaults/main.yml — это у нас переменные, которые юзверь может переопределить
+
+    <img width="1286" height="593" alt="image" src="https://github.com/user-attachments/assets/83095dc7-e00e-4f18-a2af-01134c82afe6" />
 
 
