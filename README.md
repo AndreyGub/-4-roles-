@@ -123,5 +123,8 @@ Ansible роль для установки и настройки Vector.
 8. Выложим роли в репозитории, проставим теги, добавиме в requirements.yml
 
    
+<img width="1060" height="559" alt="image" src="https://github.com/user-attachments/assets/0887c966-0eff-43a1-8a05-86c651888345" />
+
+
 
   
