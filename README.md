@@ -57,4 +57,9 @@ ansible-galaxy install -r requirements.yml -p roles
 
   <img width="1286" height="593" alt="image" src="https://github.com/user-attachments/assets/83095dc7-e00e-4f18-a2af-01134c82afe6" />
 
+-- vector-role/vars/main.yml — внутренние роли не переопределяются юзвером
+
+<img width="1255" height="552" alt="image" src="https://github.com/user-attachments/assets/e19d21a2-afbe-4349-b35d-e1abba56e7fe" />
+
+
 
