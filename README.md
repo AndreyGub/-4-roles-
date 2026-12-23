@@ -126,5 +126,8 @@ Ansible роль для установки и настройки Vector.
 <img width="1060" height="559" alt="image" src="https://github.com/user-attachments/assets/0887c966-0eff-43a1-8a05-86c651888345" />
 
 
+- Устанавливаем роли
+  
+  <img width="1103" height="297" alt="image" src="https://github.com/user-attachments/assets/e073bb6b-4f96-45b7-b2b1-5d3dc87bee67" />
 
   
