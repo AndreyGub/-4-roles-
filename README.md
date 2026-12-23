@@ -1,11 +1,6 @@
 # -4-roles- 
 ### Домашнее задание к занятию 4 «Работа с roles» Губайдуллин Андрей Фраритович
 
-Подготовка к выполнению
-1. Необязательно. Познакомьтесь с LightHouse.
-2. Создайте два пустых публичных репозитория в любом своём проекте: vector-role и lighthouse-role.
-3. Добавьте публичную часть своего ключа к своему профилю на GitHub.
-Основная часть
 Ваша цель — разбить ваш playbook на отдельные roles.
 Задача — сделать roles для ClickHouse, Vector и LightHouse и написать playbook для использования этих ролей.
 Ожидаемый результат — существуют три ваших репозитория: два с roles и один с playbook.
@@ -33,8 +28,15 @@ ________________________________________
 
 
  
-# Ответ:  
--- 2. Создайте два пустых публичных репозитория в любом своём проекте: vector-role и lighthouse-role.
+### Ответ:  
+1. Создаем requirements.yml и скачаем роль ClickHouse
+   <img width="1061" height="647" alt="image" src="https://github.com/user-attachments/assets/be014b9e-ff8b-4a93-898f-ac7e10853400" />
+2. Устанавливаем роль:
+ansible-galaxy install -r requirements.yml -p roles
+   
+<img width="1305" height="329" alt="image" src="https://github.com/user-attachments/assets/ce90506c-fac3-4c27-a53c-4d598d51fd33" />
+
+3. Создайте два пустых публичных репозитория в любом своём проекте: vector-role и lighthouse-role.
 <img width="1208" height="445" alt="image" src="https://github.com/user-attachments/assets/ce085f88-606f-4c0d-a759-6604fbff07f7" />
 
 -- 3.  Создаем requirements.yml и далее загрузка роли clickhouse.  Создаем рабочую директорию для playbook:
