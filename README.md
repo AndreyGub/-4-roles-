@@ -63,4 +63,12 @@ ansible-galaxy install -r requirements.yml -p roles
 
 получается так.. разделения: в defaults — то, что может менять юзер роли (vector_version, vector_config, пути), а в vars — внутренние системные значения (vector_service_name, vector_config_path, URL).
 
+5. Переносим шаблоны конфигов в templates
+
+-- Создаем vector-role/templates/vector.yaml.j2
+
+   <img width="1204" height="473" alt="image" src="https://github.com/user-attachments/assets/d53130a1-8f35-40f9-bbe4-e40d36c17dd6" />
+
+
+
 
