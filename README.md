@@ -67,22 +67,23 @@ ansible-galaxy install -r requirements.yml -p roles
 
 -- Создаем vector-role/templates/vector.yaml.j2
   <img width="1204" height="473" alt="image" src="https://github.com/user-attachments/assets/d53130a1-8f35-40f9-bbe4-e40d36c17dd6" />
+
 6. двее роли и их параметры
 
 Ansible роль для установки и настройки Vector.
 
-## Требования
+- какие требования
 - RedHat/CentOS (yum)
 - Права root (`become: true`)
 
-## Переменные
+какие переменные
  - `vector_version` `0.45.0`  Версия Vector 
  -  `vector_config_dir` `/etc/vector` Каталог конфигурации
  -  `vector_service_state` | `started` | Состояние сервиса 
  - `vector_service_enabled` | `true` | Автозапуск сервиса 
  - `vector_config` это в `defaults/main.yml`  конфиг Vector 
 
-## Пример использования
+- пример использования
 
  yaml
 - hosts: vector
