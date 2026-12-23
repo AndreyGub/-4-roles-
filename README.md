@@ -72,7 +72,7 @@ ansible-galaxy install -r requirements.yml -p roles
 
 Ansible роль для установки и настройки Vector.
 
-- какие требования
+ какие требования
 - RedHat/CentOS (yum)
 - Права root (`become: true`)
 
@@ -85,13 +85,13 @@ Ansible роль для установки и настройки Vector.
    
 ---
 
-- пример использования
+ пример использования
 
  yaml
 - hosts: vector
 -  become: true
  - roles:
-    - vector-role
+    - vector-rle
 
  
 
