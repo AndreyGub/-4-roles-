@@ -114,6 +114,10 @@ Ansible роль для установки и настройки Vector.
 
   <img width="1195" height="527" alt="image" src="https://github.com/user-attachments/assets/2c376d95-9604-4220-be98-66b43832eae7" />
 
-- потом lighthouse-role/templates/lighthouse.conf.j2
+- потом создаем lighthouse-role/templates/lighthouse.conf.j2
+
+  <img width="1172" height="505" alt="image" src="https://github.com/user-attachments/assets/8be9bfef-566f-4365-9ac2-50cb00274f05" />
+
+
 
   
